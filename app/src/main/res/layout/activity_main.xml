@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#45453D">
+
+    <!-- Header amarillo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#F2F044"
+        android:orientation="vertical"
+        android:gravity="bottom"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hola, Juan"
+            android:textSize="16sp"
+            android:textColor="#6B6A3A"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cuenta de ahorros"
+            android:textSize="13sp"
+            android:textColor="#8A8950"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvSaldo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$ 0.00"
+            android:textSize="38sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A10"/>
+
+    </LinearLayout>
+
+    <!-- Sección formulario -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#52524A"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Realizar transaccion"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#F2F044"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ingresa el monto que deseas mover"
+            android:textSize="13sp"
+            android:textColor="#A0A093"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Campo monto -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monto"
+            android:textSize="12sp"
+            android:textColor="#F2F044"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etMonto"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="$ 0.00"
+            android:textColorHint="#7A7A6E"
+            android:inputType="numberDecimal"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Botones -->
+        <Button
+            android:id="@+id/btnConsignar"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Consignar"
+            android:textSize="15sp"
+            android:textColor="#45453D"
+            android:textStyle="bold"
+            android:backgroundTint="#F2F044"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnRetirar"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Retirar"
+            android:textSize="15sp"
+            android:textColor="#F2F044"
+            android:textStyle="bold"
+            android:backgroundTint="#6B6B5E"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Mensaje de estado -->
+        <TextView
+            android:id="@+id/tvMensaje"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textColor="#F2F044"/>
+
+    </LinearLayout>
+
+</LinearLayout>
